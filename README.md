@@ -22,3 +22,5 @@ Projects from freeCodeCamp's Responsive Web Design certification, one folder per
   ([live demo](https://abu-249607.github.io/freecodecamp-responsive-web-design/media-hub-v2/))
 - [`media-hub-v3/`](media-hub-v3/) — same page styled: matte black theme, card sections, Google Font, responsive media, hover effect
   ([live demo](https://abu-249607.github.io/freecodecamp-responsive-web-design/media-hub-v3/))
+- [`heart-icon/`](heart-icon/) — an inline `<svg>` with a `viewBox` and a `<path>`
+  ([live demo](https://abu-249607.github.io/freecodecamp-responsive-web-design/heart-icon/))
