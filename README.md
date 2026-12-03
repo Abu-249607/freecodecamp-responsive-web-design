@@ -24,3 +24,5 @@ Projects from freeCodeCamp's Responsive Web Design certification, one folder per
   ([live demo](https://abu-249607.github.io/freecodecamp-responsive-web-design/media-hub-v3/))
 - [`heart-icon/`](heart-icon/) — an inline `<svg>` with a `viewBox` and a `<path>`; accessible (`role`, `<title>`), CSS heartbeat animation
   ([live demo](https://abu-249607.github.io/freecodecamp-responsive-web-design/heart-icon/))
+- [`video-iframe/`](video-iframe/) — embedding a YouTube video with `<iframe>` (`title`, `allow`, `allowfullscreen`, `loading="lazy"`), responsive 16:9 sizing
+  ([live demo](https://abu-249607.github.io/freecodecamp-responsive-web-design/video-iframe/))
